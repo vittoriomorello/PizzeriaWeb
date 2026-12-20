@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pizzeria bella Napoli</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="tm-container">
+    <header><h1>Pizzeria bella Napoli</h1></header>
+
+    <nav>
+      <button class="active" data-tab="Pizze">Pizze</button>
+      <button data-tab="Dolci">Dolci</button>
+      <button data-tab="Bevande">Bevande</button>
+    </nav>
+
+    <!-- elenco pizze -->
+    <div id="Pizze" class="tm-tab-content active">
+      <div class="tm-list">
+
+      </div>
+    </div>
+    <!-- elenco dolci -->
+    <div id="Dolci" class="tm-tab-content">
+      <div class="tm-list">
+
+      </div>
+    </div>
+    <!-- elenco bevande -->
+    <div id="Bevande" class="tm-tab-content">
+      <div class="tm-list">
+
+        <div class="tm-list-item">
+          <div class="tm-list-item-img" role="img" aria-label="Caffè Espresso">☕</div>
+          <div class="tm-list-item-text">
+            <h3 class="tm-list-item-name">Caffè Espresso <span class="tm-list-item-price">€2.50</span></h3>
+            <p class="tm-list-item-description">Miscela arabica di qualità superiore.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+    <!-- end Menu Page -->
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
