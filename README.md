@@ -21,6 +21,3 @@ Ogni sviluppatore deve aggiungere due portate nel proprio menù:
 3. Fai push sul tuo branch il prima possibile.
 4. Quando il lavoro è pronto apri una pull request.
 5. Il project manager (PM) revisiona, approva e fa il merge su `main`.
-
-## Come aggiungere una voce
-Copia il blocco `<div class="tm-list-item">` di esempio (il Caffè Espresso nelle Bevande), incollalo dentro il `<div class="tm-list">` della tua sezione e cambia nome, prezzo e descrizione.
