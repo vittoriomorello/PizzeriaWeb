@@ -5,9 +5,9 @@ Applicazione web per la pizzeria **Pizzeria bella Napoli**: un menù composto da
 
 ## Compiti
 Ogni sviluppatore deve aggiungere due portate nel proprio menù:
-- sviluppatore A: assegnato al menù **Pizze**
-- sviluppatore B: assegnato al menù **Dolci**
-- sviluppatore C: assegnato al menù **Bevande**
+- sviluppatore A Doddis: assegnato al menù **Pizze**
+- sviluppatore B Simone: assegnato al menù **Dolci**
+- sviluppatore C Romeo: assegnato al menù **Bevande**
 
 ## Struttura del progetto
 - `index.html`: pagina del menù (file modificato da tutti gli sviluppatori)
